@@ -102,19 +102,19 @@ Project will be live at **http://localhost:3000** 🚀
 ## 📸 Screenshots
 
 ### 🔐 Authentication
-![Login Page](./screenshots/Login.png)
-![Signup Page](./screenshots/Signup.png)
+![Login Page](./public/screenshots/Login.png)
+![Signup Page](./public/screenshots/Signup.png)
 
 ### 📝 Blog Webpage
-![Blog Home](./screenshots/Home1.png)
-![Blog Home](./screenshots/Home2.png)
-![Blog Home](./screenshots/Home3.png)
+![Blog Home](./public/screenshots/Home1.png)
+![Blog Home](./public/screenshots/Home2.png)
+![Blog Home](./public/screenshots/Home3.png)
 
 ### 👤 Profile Management
-![Blog Create](./screenshots/AddBlog.png)
+![Blog Create](./public/screenshots/AddBlog.png)
 
 ### 👤 Profile Management
-![Profile Page](./screenshots/Profile.png)
+![Profile Page](./public/screenshots/Profile.png)
 
 ---
 
